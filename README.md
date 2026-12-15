@@ -236,3 +236,11 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:f4f4f5,50:71717a,100:090909&section=footer" width="100%" alt="" />
 
 </div>
+
+## Currently Building
+
+- **BluePulse AI** — building groundwater intelligence tools that help organizations understand and manage water resources.
+- **Merchant Reality Engine** — exploring WhatsApp-first workflows for self-help groups, orders, commitments, and payments.
+- **Noisy Cell Counter** — working on more reliable cell-counting workflows for ophthalmic analysis.
+
+I enjoy turning research and real-world problems into practical software, experimenting with AI/ML, and shipping products that people can use.
